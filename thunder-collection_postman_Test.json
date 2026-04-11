@@ -1,0 +1,50 @@
+{
+    "info": {
+        "_postman_id": "d6c8b348-9956-4235-92a2-8bc9ac49e4bd",
+        "name": "Test",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "description": ""
+    },
+    "item": [
+        {
+            "name": "https://api.eventhub.rahulshettyacademy.com/api/auth/login",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "https://api.eventhub.rahulshettyacademy.com/api/auth/login",
+                    "path": [
+                        "api",
+                        "auth",
+                        "login"
+                    ],
+                    "protocol": "https",
+                    "host": [
+                        "api",
+                        "eventhub",
+                        "rahulshettyacademy",
+                        "com"
+                    ]
+                },
+                "header": [
+                    {
+                        "key": "Accept",
+                        "value": "application/json"
+                    },
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"email\": \"test+1@example.com\",\n  \"password\": \"secret123\"\n}"
+                }
+            }
+        }
+    ]
+}
